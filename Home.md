@@ -9,3 +9,6 @@ Welcome to the AuroraSheet wiki!
 |  add here |  add here   | add here
 |  add here |  add here   | add here
 |  add here |  add here   | add here
+
+### Project Part 2 -- Preparation
+[Product Backlog](https://github.com/orgs/CMPUT301F23T26/projects/3)
