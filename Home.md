@@ -11,3 +11,4 @@ Welcome to the AuroraSheet wiki!
 |  add here |  add here   | add here
 ### Project Part 2 -- Preparation
 [Product Backlog](https://github.com/orgs/CMPUT301F23T26/projects/3)
+[Object‐Oriented Analysis: CRC cards](https://github.com/CMPUT301F23T26/AuroraSheet/wiki/Object%E2%80%90Oriented-Analysis:-CRC-cards)
