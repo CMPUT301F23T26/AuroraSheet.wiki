@@ -6,7 +6,7 @@ Welcome to the AuroraSheet wiki!
 |  add here |  add here   | add here
 |Nikhil Nayyar|nnayyar1|nikhilualberta
 |Krisraj Chahal | krisraj | krrischahal
-|  add here |  add here   | add here
+|Harrison Pang|zpang2|pangstar019
 |  add here |  add here   | add here
 |  add here |  add here   | add here
 ### Project Part 2 -- Preparation
