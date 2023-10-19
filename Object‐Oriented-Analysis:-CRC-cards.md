@@ -1,8 +1,9 @@
 copy and paste these tables in markdown and add more rows as needed
 | Item |  |
 |----------------------|-----------------------|
-| - [Responsibility 1] | - [Collaborator 1]    |
-| - [Responsibility 2] | - [Collaborator 2]    |
+| - Container for [item name, price, amount, notes] | - ItemActivity    |
+| - Remembers itself as a unique item | - CustomArrayAdapter    |
+| - wishlist: be able to function even if a new column/infoslot is added |     |
 
 | Tag |  |
 |----------------------|-----------------------|
