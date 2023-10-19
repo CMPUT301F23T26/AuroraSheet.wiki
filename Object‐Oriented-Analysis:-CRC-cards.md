@@ -1,9 +1,9 @@
 copy and paste these tables in markdown and add more rows as needed
 | Item |  |
 |----------------------|-----------------------|
-| - Container for [item name, price, amount, notes] | - ItemActivity    |
-| - Remembers itself as a unique item | - CustomArrayAdapter    |
-| - wishlist: be able to function even if a new column/infoslot is added |     |
+| -Container for [item name, price, amount, notes] | -ItemActivity    |
+| -Remembers itself as a unique item | -CustomArrayAdapter    |
+| -Wishlist: be able to function even if a new column/infoslot is added |     |
 
 | Tag |  |
 |----------------------|-----------------------|
