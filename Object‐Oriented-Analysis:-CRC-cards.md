@@ -7,31 +7,31 @@ copy and paste these tables in markdown and add more rows as needed
 
 | Tag |  |
 |----------------------|-----------------------|
-| -To be applied to one or more items | Item    |
-| be a marker for filtering | ItemActivity    |
-
+| -To be applied to one or more items | -Item    |
+| -be a marker for filtering | -ItemActivity    |
+| -has a colour for its display |  |
 
 | User |  |
 |----------------------|-----------------------|
-| - [Responsibility 1] | - [Collaborator 1]    |
-| - [Responsibility 2] | - [Collaborator 2]    |
+| -Shows which is the active user of the app | -UserFragment  |
+| -can be switched |    |
 
 | CustomArrayAdapter |  |
 |----------------------|-----------------------|
-| - [Responsibility 1] | - [Collaborator 1]    |
-| - [Responsibility 2] | - [Collaborator 2]    |
+| -making a custom list | -Item  |
+
 
 | MainActivity |  |
 |----------------------|-----------------------|
-| - [Responsibility 1] | - [Collaborator 1]    |
-| - [Responsibility 2] | - [Collaborator 2]    |
+| -Display list of inventory items | -CustomArrayAdapter    |
+|    | -Item   |
+|    | -ItemActivity |
 
 | ItemActivity |  |
 |----------------------|-----------------------|
-| - [Responsibility 1] | - [Collaborator 1]    |
-| - [Responsibility 2] | - [Collaborator 2]    |
+| -Shows an Item and allows editing. (what about adding?)  | -Item   |
+| -Sends an Item to the data structure that stores the item | -Tag   |
 
 | UserFragment |  |
 |----------------------|-----------------------|
-| - [Responsibility 1] | - [Collaborator 1]    |
-| - [Responsibility 2] | - [Collaborator 2]    |
+| -Displaying the user data | -User   |
