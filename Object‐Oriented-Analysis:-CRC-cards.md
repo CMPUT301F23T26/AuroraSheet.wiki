@@ -29,7 +29,7 @@ copy and paste these tables in markdown and add more rows as needed
 
 | ItemActivity |  |
 |----------------------|-----------------------|
-| -Shows an Item and allows editing. (what about adding?)  | -Item   |
+| -Shows an Item and allows editing   | -Item   |
 | -Sends an Item to the data structure that stores the item | -Tag   |
 
 | UserFragment |  |
