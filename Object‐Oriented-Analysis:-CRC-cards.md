@@ -7,8 +7,9 @@ copy and paste these tables in markdown and add more rows as needed
 
 | Tag |  |
 |----------------------|-----------------------|
-| -To be applied to one or more items | - [Collaborator 1]    |
-| - [Responsibility 2] | - [Collaborator 2]    |
+| -To be applied to one or more items | Item    |
+| be a marker for filtering | ItemActivity    |
+
 
 | User |  |
 |----------------------|-----------------------|
