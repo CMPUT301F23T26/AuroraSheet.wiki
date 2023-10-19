@@ -7,7 +7,7 @@ copy and paste these tables in markdown and add more rows as needed
 
 | Tag |  |
 |----------------------|-----------------------|
-| - [Responsibility 1] | - [Collaborator 1]    |
+| -To be applied to one or more items | - [Collaborator 1]    |
 | - [Responsibility 2] | - [Collaborator 2]    |
 
 | User |  |
