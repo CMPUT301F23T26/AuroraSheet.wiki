@@ -7,7 +7,7 @@ Welcome to the AuroraSheet wiki!
 |Nikhil Nayyar|nnayyar1|nikhilualberta
 |Krisraj Chahal | krisraj | krrischahal
 |Harrison Pang|zpang2|pangstar019
-|  add here |  add here   | add here
+|  Jiahao Zhang |  jzhang2   | Jeycanate
 |  add here |  add here   | add here
 ### Project Part 2 -- Preparation
 * [Product Backlog](https://github.com/orgs/CMPUT301F23T26/projects/3) 
