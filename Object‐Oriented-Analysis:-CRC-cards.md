@@ -4,8 +4,8 @@ copy and paste these tab| | |les in markdown and add more rows as needed
 | -A common page in running the app | -Item   |
 | -Display list of inventory items | -ItemsList    |
 | -Represent a correct number of items on screen. | -ItemActivity  |
-| -If filters or tags are active, limits the items shown on the itemsList ||
-| -Allow scrolling  | -ActiveFilters |
+| -If filters or tags are active, limits the items shown on the itemsList | -ActiveFilters |
+| -Allow scrolling  |  |
 
 
 | ItemsList |  |
@@ -18,7 +18,7 @@ copy and paste these tab| | |les in markdown and add more rows as needed
 |----------------------|-----------------------|
 | -Shows an Item and allows editing   | -Item   |
 | -Sends an Item to the data structure that stores the item | -Tag   |
-| -If adding an item, initialise all fields to empty |-PhotoFragment |
+| -If adding an item, initialise all fields to empty |-SelectPhotoSource |
 | -If editing an item, correctly copy all its information | |
 | -Provide a button to delete an item | |
 | -Provide a button to delete a picture associated with an item | |
@@ -28,7 +28,7 @@ copy and paste these tab| | |les in markdown and add more rows as needed
 | Item |  |
 |----------------------|-----------------------|
 | -Container for [item name, price, amount, notes] | -ItemActivity    |
-| -Remembers itself as a unique item | -CustomArrayAdapter    |
+| -Remembers itself as a unique item | -ItemsList   |
 | -Wishlist: be able to function even if a new column/infoslot is added |     |
 
 | SelectPhotoSource |  |
@@ -49,6 +49,12 @@ copy and paste these tab| | |les in markdown and add more rows as needed
 | -To be applied to one or more items | -Item    |
 | -be a marker for filtering | -ItemActivity    |
 | -has a colour for its display |  |
+
+| UserList | |
+|----------------------|-----------------------|
+| -A data structure for keeping track of existing and new users | -UserSelectionFragment  |
+|  |  |
+
 
 | User |  |
 |----------------------|-----------------------|
