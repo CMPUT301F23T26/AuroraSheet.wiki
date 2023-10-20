@@ -5,6 +5,7 @@ UI mockup Overview
 
 User page activity\
 ![5](https://github.com/CMPUT301F23T26/AuroraSheet/assets/71449545/7fde222d-30ce-498d-a769-e2521c39eff9) 
+
 Comment: Log out will delete the user from user list and navigate to user select fragment.\
          Switch will navigate to the user select fragment.\
          Sliding down will return to main menu.
@@ -25,11 +26,13 @@ Clicking add button at bottom-right will navigate to an empty item view activity
 
 Main menu (selected)\
 ![10](https://github.com/CMPUT301F23T26/AuroraSheet/assets/71449545/62db48d1-dadd-4266-badc-fe4ec0f77b73)
+
 Clicking on the item icon will select the item, where the delete and edit/view prompt will show.
 
 
 Item page activity\
 ![2](https://github.com/CMPUT301F23T26/AuroraSheet/assets/71449545/8c0708eb-734d-4efa-a215-e3c886d9b7e4)
+
 The trash bin at the top-right icon deletes the item.\
 left arrow returns to the previous menu(main menu)\
 Plus and minus sign to adjust item quantity\
@@ -54,6 +57,7 @@ Item select from album (selected)\
 
 Scan/camera\
 ![8](https://github.com/CMPUT301F23T26/AuroraSheet/assets/71449545/a5086741-a426-4f1e-8e87-fd9f8a69272b)
+
 Left arrow to return to previous activity.\
 Middle bar to scan bar-code.\
 Bottom white circle to confirm/take picture.\
