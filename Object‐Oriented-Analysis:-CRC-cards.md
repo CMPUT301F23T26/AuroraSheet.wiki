@@ -5,7 +5,7 @@ copy and paste these tab| | |les in markdown and add more rows as needed
 | -Display list of inventory items | -ItemsList    |
 | -Represent a correct number of items on screen. | -ItemActivity  |
 | -If filters or tags are active, limits the items shown on the itemsList ||
-| -Allow scrolling  |  |
+| -Allow scrolling  | -ActiveFilters |
 
 
 | ItemsList |  |
@@ -31,17 +31,18 @@ copy and paste these tab| | |les in markdown and add more rows as needed
 | -Remembers itself as a unique item | -CustomArrayAdapter    |
 | -Wishlist: be able to function even if a new column/infoslot is added |     |
 
-| PhotoFragment |  |
+| SelectPhotoSource |  |
 |----------------------|-----------------------|
-| -Displays fragment for choosing how to upload a photo| -ItemActivity    |
+| -Displays fragment for choosing how to upload a photo | -ItemActivity    |
 | | -Item|
 | | -CameraActivity    |
 
 | CameraActivity    |  |
 |----------------------|-----------------------|
-| -Take photo for photo upload| -ItemActivity    |
-| -able to scan barcode | -Item |
-
+| -Take photo for photo upload | -ItemActivity    |
+| -if the operating system provides a photo selection menu, use that | -Item |
+| -camera might be provided by the operating system | -SelectPhotoSource |
+| -todo: barcode scanning. does this take a picture or a live camera feed? ||
 
 | Tag |  |
 |----------------------|-----------------------|
@@ -62,7 +63,7 @@ copy and paste these tab| | |les in markdown and add more rows as needed
 | -List known users with a name and picture | -LoginFragment |
 | -Provide a means for selecting another user | -UserList |
 | -Provide a means for adding a new user |  |
-| -Is there a picture? |  |
+| -Is there a picture for each user? |  |
 
 | LoginFragment |  |
 |----------------------|-----------------------|
@@ -72,9 +73,17 @@ copy and paste these tab| | |les in markdown and add more rows as needed
 
 | FilterFragment | |
 |----------------------|-----------------------|
-| As of our current draft, displays three ways of filtering at once | |
-|  | |
-| | |
+| -As of our current draft, displays three ways of filtering at once | -ActiveFilters |
+| -Accept comma-separated keywords to search| |
+| -Text fields to accept a before date and after date | |
+| -Enables a reset to a default no-filter state ||
+
+| ActiveFilters | |
+|----------------------|-----------------------|
+| -Tells which filters are currently active | -MainActivity |
+| -Includes tags and the other text fields | -Tag |
+| -Tells when tag filters are activated or not | -FilterFragment |
+
 
 | (unnamed) | |
 |----------------------|-----------------------|
