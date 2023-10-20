@@ -20,6 +20,18 @@ copy and paste these tables in markdown and add more rows as needed
 | -Remembers itself as a unique item | -CustomArrayAdapter    |
 | -Wishlist: be able to function even if a new column/infoslot is added |     |
 
+| PhotoFragment |  |
+|----------------------|-----------------------|
+| -Displays fragment for choosing how to upload a photo| -ItemActivity    |
+| | -Item|
+| | -CameraActivity    |
+
+| CameraActivity    |  |
+|----------------------|-----------------------|
+| -Take photo for photo upload| -ItemActivity    |
+| -able to scan barcode | -Item|
+
+
 | Tag |  |
 |----------------------|-----------------------|
 | -To be applied to one or more items | -Item    |
