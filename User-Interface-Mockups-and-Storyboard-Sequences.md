@@ -4,7 +4,7 @@ UI mockup Overview
 ![UI2](https://github.com/CMPUT301F23T26/AuroraSheet/assets/71449545/c4752f13-c5e3-4466-90d8-de6c77b0713f)
 
 User page activity\
-![5](https://github.com/CMPUT301F23T26/AuroraSheet/assets/71449545/7fde222d-30ce-498d-a769-e2521c39eff9)
+![5](https://github.com/CMPUT301F23T26/AuroraSheet/assets/71449545/7fde222d-30ce-498d-a769-e2521c39eff9) \
 Comment: **Log out** will delete the user from user list and navigate to user select fragment.\
          **Switch** will navigate to the user select fragment.
 User select fragment\
