@@ -7,13 +7,14 @@ User page activity\
 ![5](https://github.com/CMPUT301F23T26/AuroraSheet/assets/71449545/7fde222d-30ce-498d-a769-e2521c39eff9) 
 Comment: Log out will delete the user from user list and navigate to user select fragment.\
          Switch will navigate to the user select fragment.\
-         Sliding down will return to main menu.\
+         Sliding down will return to main menu.
 
 User select fragment\
 ![20231019183828](https://github.com/CMPUT301F23T26/AuroraSheet/assets/71449545/3de37b8c-963a-4852-a31e-e614e01377e3)
 
 **Main menu**\
 ![9](https://github.com/CMPUT301F23T26/AuroraSheet/assets/71449545/fe807fcd-b7af-4d14-84b0-f9e1e083dd34)
+
 Clicking on user icon will navigate to user page.\
 Clicking on the most top-right icon will navigate to sorting fragment.\
 Clicking on the right second icon will navigate to filtering fragment.\
