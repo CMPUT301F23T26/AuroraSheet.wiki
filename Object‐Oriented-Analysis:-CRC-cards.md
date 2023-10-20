@@ -1,14 +1,16 @@
-copy and paste these tables in markdown and add more rows as needed
+copy and paste these tab| | |les in markdown and add more rows as needed
 | MainActivity |  |
 |----------------------|-----------------------|
 | -Display list of inventory items | -ItemsList    |
 | -A common page in running the app | -Item   |
-| -Allow scrolling  | -ItemActivity |
+| -Represent a correct number of items on screen. | -ItemActivity  |
+| -Allow scrolling  |  |
+| -If filters or tags are active, limits the items shown on the itemsList ||
 
 | ItemsList |  |
 |----------------------|-----------------------|
 | -Represents a different full inventory for each user | -Item  |
-| - | -User  |
+| -Accepts new items, allows old ones to be stored and deleted | -User  |
 | - | -MainActivity  |
 
 | ItemActivity |  |
@@ -37,7 +39,7 @@ copy and paste these tables in markdown and add more rows as needed
 | CameraActivity    |  |
 |----------------------|-----------------------|
 | -Take photo for photo upload| -ItemActivity    |
-| -able to scan barcode | -Item|
+| -able to scan barcode | -Item |
 
 
 | Tag |  |
@@ -49,23 +51,29 @@ copy and paste these tables in markdown and add more rows as needed
 | User |  |
 |----------------------|-----------------------|
 | -Shows which is the active user of the app | -UserSelectionFragment  |
-| -can be switched |    |
+| -can be switched | -Picture? |
 | -decides which inventory is being used |    |
+| -may have a picture |    |
 
 | UserSelectionFragment |  |
 |----------------------|-----------------------|
-| -Displaying the user data | -User   |
-| List known users with a name and picture | -LoginFragment|
-| Provide a means for selecting another user | -UserList |
-| Provide a means for adding a new user |  |
-| Provide a means for selecting another user |  |
+| -Displaying the user data like the identifier | -User  |
+| -List known users with a name and picture | -LoginFragment |
+| -Provide a means for selecting another user | -UserList |
+| -Provide a means for adding a new user |  |
+| -Is there a picture? |  |
 
 | LoginFragment |  |
 |----------------------|-----------------------|
-| (Securely?) allow a user to log in, with a username (and password?) | -UserSelectionFragment |
-| Contains the menu for creating a new user, with all its attributes. Maybe this goes into a different fragment. | -UserList |
-| May be obsolete if there is no need for a user to be locked? |  |
+| -(Securely?) allow a user to log in, with a username (and password?) | -UserSelectionFragment |
+| -Contains the menu for creating a new user, with all its attributes. Maybe this goes into a different fragment. | -UserList |
+| -May be obsolete if there is no need for a user to be locked? |  |
 
-| FilterFragment |
+| FilterFragment | |
 |----------------------|-----------------------|
+| As of our current draft, displays three ways of filtering at once | |
+|  | |
+| | |
+
+| (unnamed) | |
 | | |
