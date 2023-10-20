@@ -1,7 +1,6 @@
 UI mockup Overview
+![UI mockup](https://github.com/CMPUT301F23T26/AuroraSheet/assets/90921445/3ff2b9c3-17c5-4cbf-b02a-0c68a2de63f3)
 
-![UI1](https://github.com/CMPUT301F23T26/AuroraSheet/assets/71449545/863718f7-346c-4b2c-b06f-92c4157b054c)
-![UI2](https://github.com/CMPUT301F23T26/AuroraSheet/assets/71449545/c4752f13-c5e3-4466-90d8-de6c77b0713f)
 
 User page activity\
 ![5](https://github.com/CMPUT301F23T26/AuroraSheet/assets/71449545/7fde222d-30ce-498d-a769-e2521c39eff9) 
