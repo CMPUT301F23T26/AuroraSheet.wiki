@@ -1,2 +1,4 @@
 Image of UI mockup
-![UI mockup](https://github.com/CMPUT301F23T26/AuroraSheet/assets/71449545/9633ff50-a986-459a-93bf-0fd5b623c75e)
+
+![UI1](https://github.com/CMPUT301F23T26/AuroraSheet/assets/71449545/863718f7-346c-4b2c-b06f-92c4157b054c)
+![UI2](https://github.com/CMPUT301F23T26/AuroraSheet/assets/71449545/c4752f13-c5e3-4466-90d8-de6c77b0713f)
