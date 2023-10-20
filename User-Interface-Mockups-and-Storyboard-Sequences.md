@@ -1,6 +1,9 @@
 UI mockup Overview
 ![UI mockup](https://github.com/CMPUT301F23T26/AuroraSheet/assets/90921445/3ff2b9c3-17c5-4cbf-b02a-0c68a2de63f3)
 
+Storyboard Sequences
+![Screenshot from 2023-10-20 15-10-34](https://github.com/CMPUT301F23T26/AuroraSheet/assets/71449545/5d3e91a5-d209-4141-82c7-96b0fcbac2f2)
+
 
 User page activity\
 ![5](https://github.com/CMPUT301F23T26/AuroraSheet/assets/71449545/7fde222d-30ce-498d-a769-e2521c39eff9) 
