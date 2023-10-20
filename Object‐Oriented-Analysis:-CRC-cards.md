@@ -1,17 +1,18 @@
 copy and paste these tab| | |les in markdown and add more rows as needed
 | MainActivity |  |
 |----------------------|-----------------------|
-| -Display list of inventory items | -ItemsList    |
 | -A common page in running the app | -Item   |
+| -Display list of inventory items | -ItemsList    |
 | -Represent a correct number of items on screen. | -ItemActivity  |
-| -Allow scrolling  |  |
 | -If filters or tags are active, limits the items shown on the itemsList ||
+| -Allow scrolling  |  |
+
 
 | ItemsList |  |
 |----------------------|-----------------------|
 | -Represents a different full inventory for each user | -Item  |
-| -Accepts new items, allows old ones to be stored and deleted | -User  |
-| - | -MainActivity  |
+| -Accepts new items, allows old ones to be stored and edited or deleted | -User  |
+|  | -MainActivity  |
 
 | ItemActivity |  |
 |----------------------|-----------------------|
@@ -22,7 +23,7 @@ copy and paste these tab| | |les in markdown and add more rows as needed
 | -Provide a button to delete an item | |
 | -Provide a button to delete a picture associated with an item | |
 | -Display the picture associated with an item, if it exists | |
-| -If editing an item, correctly copy all its information | |
+| -If editing an item, correctly copy all its information when first displaying it | |
 
 | Item |  |
 |----------------------|-----------------------|
