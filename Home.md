@@ -8,7 +8,7 @@ Welcome to the AuroraSheet wiki!
 |Krisraj Chahal | krisraj | krrischahal
 |Harrison Pang|zpang2|pangstar019
 |  Jiahao Zhang |  jzhang2   | Jeycanate
-|  add here |  add here   | add here
+|  Raina Nahachewsky |  jnahache   | naha-s1
 ### Project Part 2 -- Preparation
 * [Product Backlog](https://github.com/orgs/CMPUT301F23T26/projects/3) 
 * [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F23T26/AuroraSheet/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
