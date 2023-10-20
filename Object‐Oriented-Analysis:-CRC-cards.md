@@ -1,4 +1,19 @@
 copy and paste these tables in markdown and add more rows as needed
+| MainActivity |  |
+|----------------------|-----------------------|
+| -Display list of inventory items | -CustomArrayAdapter    |
+|    | -Item   |
+|    | -ItemActivity |
+
+| CustomArrayAdapter |  |
+|----------------------|-----------------------|
+| -making a custom list | -Item  |
+
+| ItemActivity |  |
+|----------------------|-----------------------|
+| -Shows an Item and allows editing   | -Item   |
+| -Sends an Item to the data structure that stores the item | -Tag   |
+
 | Item |  |
 |----------------------|-----------------------|
 | -Container for [item name, price, amount, notes] | -ItemActivity    |
@@ -15,22 +30,6 @@ copy and paste these tables in markdown and add more rows as needed
 |----------------------|-----------------------|
 | -Shows which is the active user of the app | -UserFragment  |
 | -can be switched |    |
-
-| CustomArrayAdapter |  |
-|----------------------|-----------------------|
-| -making a custom list | -Item  |
-
-
-| MainActivity |  |
-|----------------------|-----------------------|
-| -Display list of inventory items | -CustomArrayAdapter    |
-|    | -Item   |
-|    | -ItemActivity |
-
-| ItemActivity |  |
-|----------------------|-----------------------|
-| -Shows an Item and allows editing   | -Item   |
-| -Sends an Item to the data structure that stores the item | -Tag   |
 
 | UserFragment |  |
 |----------------------|-----------------------|
