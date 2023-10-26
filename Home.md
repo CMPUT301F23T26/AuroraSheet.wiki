@@ -4,7 +4,7 @@ Welcome to the AuroraSheet wiki!
 |Name |CCID|Github username|
 |-----|--------|--------|
 | Mehreen Naseer | mnaseer | mehreenpa
-|Nikhil Nayyar|nnayyar1|nikhilualberta
+|Nikhil Nayyar|nnayyar1|nikhilualberta, Nikhil6767
 |Krisraj Chahal | krisraj | krrischahal
 |Harrison Pang|zpang2|pangstar019
 |  Jiahao Zhang |  jzhang2   | Jeycanate
