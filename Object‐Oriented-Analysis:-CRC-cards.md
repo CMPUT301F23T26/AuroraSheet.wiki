@@ -1,4 +1,3 @@
-copy and paste these tab| | |les in markdown and add more rows as needed
 | MainActivity |  |
 |----------------------|-----------------------|
 | -A common page in running the app | -Item   |
