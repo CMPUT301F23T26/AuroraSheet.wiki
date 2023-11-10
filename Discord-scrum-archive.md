@@ -1,7 +1,5 @@
 
-nJ
- — 
-06/10/2023 11:18
+## nJ — 06/10/2023 11:18
 proposal: three times a week, we write
 
 what we did
@@ -13,39 +11,30 @@ did: made the repository
 plan to do: nothing honestly
 obstacles: other work to focus on in the immediate future
 
- 
-nJ
- — 
-23/10/2023 14:01
+##  
+## nJ — 23/10/2023 14:01
 do we have time before class on friday for a small meeting?
-Bonobo
- — 
-23/10/2023 14:30
+
+## Bonobo — 23/10/2023 14:30
 I'm available at like 10:20 on Friday
-Jey
- — 
-23/10/2023 14:54
+
+## Jey — 23/10/2023 14:54
 I can be there at 10
-Mehreen Naseer
- — 
-23/10/2023 14:54
+
+## Mehreen Naseer — 23/10/2023 14:54
 I have class from 10-2
 I can just skip 322 i guess
-nJ
- — 
-23/10/2023 15:07
+
+## nJ — 23/10/2023 15:07
 i don't think it's worth it to skip a class, unless the class has an asynchronous part or you don't get much out of attending it live
-Mehreen Naseer
- — 
-23/10/2023 17:15
+
+## Mehreen Naseer — 23/10/2023 17:15
 Can we move it to 9 or 2?
-Bonobo
- — 
-23/10/2023 17:55
+
+## Bonobo — 23/10/2023 17:55
 I could do 2
-nJ
- — 
-23/10/2023 18:00
+
+## nJ — 23/10/2023 18:00
 results code
 
 cc3y7np
