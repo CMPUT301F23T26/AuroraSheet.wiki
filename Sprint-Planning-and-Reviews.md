@@ -1,5 +1,6 @@
 ### Week of Oct 22-Oct 28
 * [US.02.01.01](https://github.com/CMPUT301F23T26/AuroraSheet/issues/8) initial implementation and layout to be completed by Nikhil
+* [US.02.01.01](https://github.com/CMPUT301F23T26/AuroraSheet/issues/8) initial implementation of customarrayadpater and item class to be completed be Krisraj
 * [US.01.03.01](https://github.com/CMPUT301F23T26/AuroraSheet/issues/8) to be completed by Jey
 * [US 02.02.01](https://github.com/CMPUT301F23T26/AuroraSheet/issues/9) to be completed by Nikhil
 * [US 03.03.01](https://github.com/CMPUT301F23T26/AuroraSheet/issues/17) to be implemented (without firebase) by Raina 
