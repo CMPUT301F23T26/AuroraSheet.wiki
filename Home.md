@@ -13,4 +13,5 @@ Welcome to the AuroraSheet wiki!
 * [Product Backlog](https://github.com/orgs/CMPUT301F23T26/projects/3) 
 * [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F23T26/AuroraSheet/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
 * [Object‐Oriented Analysis: CRC cards](https://github.com/CMPUT301F23T26/AuroraSheet/wiki/Object%E2%80%90Oriented-Analysis:-CRC-cards)
+### Project Part 3 -- Half-Way Checkpoint
 
