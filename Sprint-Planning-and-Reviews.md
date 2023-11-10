@@ -4,12 +4,13 @@
 * [US 02.02.01](https://github.com/CMPUT301F23T26/AuroraSheet/issues/9) to be completed by Nikhil
 * [US 03.03.01](https://github.com/CMPUT301F23T26/AuroraSheet/issues/17) to be implemented (without firebase) by Raina 
 * [US 02.03.01](https://github.com/CMPUT301F23T26/AuroraSheet/issues/10) to be implemented (without firebase) by Raina
-* [US 06.01.01](https://github.com/CMPUT301F23T26/AuroraSheet/issues/15) implementation of login and signup with Firebase to be completed by Mehreen
+* [US 06.01.01](https://github.com/CMPUT301F23T26/AuroraSheet/issues/15) implementation of login and signup without Firebase to be completed by Mehreen
 
 ### Week of Oct 29-Nov 4
 * [US 01.01.01](https://github.com/CMPUT301F23T26/AuroraSheet/issues/2) initial implementation to be completed by Nikhil
 * [US 01.03.01](https://github.com/CMPUT301F23T26/AuroraSheet/issues/6) initial implementation to be completed by Jey
 * [US 01.04.01](https://github.com/CMPUT301F23T26/AuroraSheet/issues/7) initial implementation to be completed by Jey
+* [US 06.01.01](https://github.com/CMPUT301F23T26/AuroraSheet/issues/15) implementation of login and signup with Firebase to be completed by Mehreen
 * [US 02.03.01](https://github.com/CMPUT301F23T26/AuroraSheet/issues/10) selection of deletion of single item to be completed by Nikhil
 * [US 01.01.01](https://github.com/CMPUT301F23T26/AuroraSheet/issues/2) implementation of firebase to add to be completed by Mehreen
 
