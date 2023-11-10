@@ -15,4 +15,5 @@ Welcome to the AuroraSheet wiki!
 * [Object‐Oriented Analysis: CRC cards](https://github.com/CMPUT301F23T26/AuroraSheet/wiki/Object%E2%80%90Oriented-Analysis:-CRC-cards)
 ### Project Part 3 -- Half-Way Checkpoint
 * Feedback: The product backlog has been updated to provide acceptance criteria for each user story
+* [Spring planning and reviews](https://github.com/CMPUT301F23T26/AuroraSheet/wiki/Sprint-Planning-and-Reviews)
 
