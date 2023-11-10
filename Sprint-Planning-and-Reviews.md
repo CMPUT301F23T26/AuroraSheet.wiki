@@ -21,3 +21,5 @@
 * [US 04.03.01](https://github.com/CMPUT301F23T26/AuroraSheet/issues/22) deletion of one attached photo to be completed by Jey
 * [US 01.03.01](https://github.com/CMPUT301F23T26/AuroraSheet/issues/6) implementation of firebase to edit  to be completed by Mehreen
 * [US 01.03.01](https://github.com/CMPUT301F23T26/AuroraSheet/issues/6) implementation of firebase to delete to be completed by Mehreen
+
+### discord scrum archive
