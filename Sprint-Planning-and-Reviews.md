@@ -23,3 +23,4 @@
 * [US 01.03.01](https://github.com/CMPUT301F23T26/AuroraSheet/issues/6) implementation of firebase to delete to be completed by Mehreen
 
 ### discord scrum archive
+[see this page](https://github.com/CMPUT301F23T26/AuroraSheet/wiki/Discord-scrum-archive)
