@@ -29,7 +29,7 @@
 
 ### Week of Nov 12-Nov 25
 * [US 05.01.01](https://github.com/CMPUT301F23T26/AuroraSheet/issues/23) implementation by Nikhil
-* [US 05.02.01](https://github.com/CMPUT301F23T26/AuroraSheet/issues/24) implementation by Nikhil
+* [US 05.02.01](https://github.com/CMPUT301F23T26/AuroraSheet/issues/24) implementation by Nikhil and Kris
 * [US 04.02.01](https://github.com/CMPUT301F23T26/AuroraSheet/issues/21) multiple photos by Jey
 * [US 04.01.01](https://github.com/CMPUT301F23T26/AuroraSheet/issues/20) multiple photo by Jey
 * [US 03.05.01](https://github.com/CMPUT301F23T26/AuroraSheet/issues/19) tag filter implementation by Harrison
