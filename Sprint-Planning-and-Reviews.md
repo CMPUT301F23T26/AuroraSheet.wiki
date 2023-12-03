@@ -27,5 +27,30 @@
 * [US 01.03.01](https://github.com/CMPUT301F23T26/AuroraSheet/issues/6) implementation of firebase to edit  to be completed by Mehreen
 * [US 01.03.01](https://github.com/CMPUT301F23T26/AuroraSheet/issues/6) implementation of firebase to delete to be completed by Mehreen
 
+### Week of Nov 12-Nov 25
+* [US 05.01.01](https://github.com/CMPUT301F23T26/AuroraSheet/issues/23) implementation by Nikhil
+* [US 05.02.01](https://github.com/CMPUT301F23T26/AuroraSheet/issues/24) implementation by Nikhil
+* [US 04.02.01](https://github.com/CMPUT301F23T26/AuroraSheet/issues/21) multiple photos by Jey
+* [US 04.01.01](https://github.com/CMPUT301F23T26/AuroraSheet/issues/20) multiple photo by Jey
+* [US 03.05.01](https://github.com/CMPUT301F23T26/AuroraSheet/issues/19) tag filter implementation by Harrison
+* [US 03.04.01](https://github.com/CMPUT301F23T26/AuroraSheet/issues/18) tag sorting implementation by Harrison
+* [US 03.02.01](https://github.com/CMPUT301F23T26/AuroraSheet/issues/16) implementation by Harrison
+
+### Week of Nov 26 - Nov 2
+* [US 05.01.01](https://github.com/CMPUT301F23T26/AuroraSheet/issues/23) UI implementation by Kris
+* [US 05.02.01](https://github.com/CMPUT301F23T26/AuroraSheet/issues/24) UI implementation by Kris
+* [US 04.03.01](https://github.com/CMPUT301F23T26/AuroraSheet/issues/22) firebase support by Jey
+* [US 04.02.01](https://github.com/CMPUT301F23T26/AuroraSheet/issues/21) firebase support by Jey
+* [US 04.01.01](https://github.com/CMPUT301F23T26/AuroraSheet/issues/20) firebase support by Jey
+* [US 03.03.01](https://github.com/CMPUT301F23T26/AuroraSheet/issues/17) Firebase integration by Harrison
+* [US 02.07.01](https://github.com/CMPUT301F23T26/AuroraSheet/issues/14) implementation by Raina
+* [US 02.06.01](https://github.com/CMPUT301F23T26/AuroraSheet/issues/13) implementation by Raina
+* [US 02.05.01](https://github.com/CMPUT301F23T26/AuroraSheet/issues/12) implementation by Raina
+* [US 02.04.01](https://github.com/CMPUT301F23T26/AuroraSheet/issues/11) implementation by Raina
+* add/edit/delete test cases by Nikhil and Jey
+* ItemManager, Item unit test by Nikhil
+* ItemDate, Validator unit test by Jey
+* UI overhaul by Mehreen
+
 ### discord scrum archive
 [see this page](https://github.com/CMPUT301F23T26/AuroraSheet/wiki/Discord-scrum-archive)
