@@ -47,6 +47,7 @@
 * [US 02.06.01](https://github.com/CMPUT301F23T26/AuroraSheet/issues/13) implementation by Raina
 * [US 02.05.01](https://github.com/CMPUT301F23T26/AuroraSheet/issues/12) implementation by Raina
 * [US 02.04.01](https://github.com/CMPUT301F23T26/AuroraSheet/issues/11) implementation by Raina
+* filter fragment interface completed by Mehreen 
 * add/edit/delete intent test cases by Nikhil and Jey
 * ItemManager, Item unit tests by Nikhil
 * ItemDate, Validator unit tests by Jey
