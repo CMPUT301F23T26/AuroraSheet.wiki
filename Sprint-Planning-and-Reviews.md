@@ -36,7 +36,7 @@
 * [US 03.04.01](https://github.com/CMPUT301F23T26/AuroraSheet/issues/18) tag sorting implementation by Harrison
 * [US 03.02.01](https://github.com/CMPUT301F23T26/AuroraSheet/issues/16) implementation by Harrison
 
-### Week of Nov 26 - Nov 2
+### Week of Nov 26 - Dec 2
 * [US 05.01.01](https://github.com/CMPUT301F23T26/AuroraSheet/issues/23) UI implementation by Kris
 * [US 05.02.01](https://github.com/CMPUT301F23T26/AuroraSheet/issues/24) UI implementation by Kris
 * [US 04.03.01](https://github.com/CMPUT301F23T26/AuroraSheet/issues/22) firebase support by Jey
@@ -47,9 +47,9 @@
 * [US 02.06.01](https://github.com/CMPUT301F23T26/AuroraSheet/issues/13) implementation by Raina
 * [US 02.05.01](https://github.com/CMPUT301F23T26/AuroraSheet/issues/12) implementation by Raina
 * [US 02.04.01](https://github.com/CMPUT301F23T26/AuroraSheet/issues/11) implementation by Raina
-* add/edit/delete test cases by Nikhil and Jey
-* ItemManager, Item unit test by Nikhil
-* ItemDate, Validator unit test by Jey
+* add/edit/delete intent test cases by Nikhil and Jey
+* ItemManager, Item unit tests by Nikhil
+* ItemDate, Validator unit tests by Jey
 * UI overhaul by Mehreen
 
 ### discord scrum archive
