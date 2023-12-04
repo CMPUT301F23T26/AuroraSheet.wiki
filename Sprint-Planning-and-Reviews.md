@@ -52,6 +52,8 @@
 * ItemManager, Item unit tests by Nikhil
 * ItemDate, Validator unit tests by Jey
 * UI overhaul by Mehreen
+* login and registration testcases Mehreen
+
 
 ### discord scrum archive
 [see this page](https://github.com/CMPUT301F23T26/AuroraSheet/wiki/Discord-scrum-archive)
