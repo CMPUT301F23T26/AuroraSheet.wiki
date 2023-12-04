@@ -19,6 +19,6 @@ Welcome to the AuroraSheet wiki!
 * [Sprint planning, scrum and reviews](https://github.com/CMPUT301F23T26/AuroraSheet/wiki/Sprint-Planning-and-Reviews)
 ### Project Part 4 -- Final Checkpoint
 * Feedback: Additional UI and unit tests have been added, additional javadoc for classes, fixed crashes on invalid input
-* [Object-Oriented Design: UML Diagram]
+* [Object-Oriented Design: UML Diagram](https://github.com/CMPUT301F23T26/AuroraSheet/wiki/Object%E2%80%90Oriented-Design:-Part-4)
 * [Sprint planning, scrum and reviews](https://github.com/CMPUT301F23T26/AuroraSheet/wiki/Sprint-Planning-and-Reviews)
 
