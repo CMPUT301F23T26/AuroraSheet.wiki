@@ -17,4 +17,8 @@ Welcome to the AuroraSheet wiki!
 * Feedback: The product backlog has been updated to provide acceptance criteria for each user story
 * [Object-Oriented Design: UML Diagram](https://github.com/CMPUT301F23T26/AuroraSheet/wiki/Object%E2%80%90Oriented-Design)
 * [Sprint planning, scrum and reviews](https://github.com/CMPUT301F23T26/AuroraSheet/wiki/Sprint-Planning-and-Reviews)
+### Project Part 4 -- Final Checkpoint
+* Feedback: Additional UI and unit tests have been added, additional javadoc for classes, fixed crashes on invalid input
+* [Object-Oriented Design: UML Diagram]
+* [Sprint planning, scrum and reviews](https://github.com/CMPUT301F23T26/AuroraSheet/wiki/Sprint-Planning-and-Reviews)
 
